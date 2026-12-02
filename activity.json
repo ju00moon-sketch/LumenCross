@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-02T19:24:26+09:00",
+ "generated_at": "2026-12-02T19:25:26+09:00",
  "roles": [
   {
    "name": "총괄",
    "state": "작업 중",
-   "last_activity_at": "2026-12-02T19:22:57+09:00"
+   "last_activity_at": "2026-12-02T19:25:25+09:00"
   },
   {
    "name": "통합·배포",
    "state": "작업 중",
-   "last_activity_at": "2026-12-02T19:24:24+09:00"
+   "last_activity_at": "2026-12-02T19:25:11+09:00"
   },
   {
    "name": "경기 코어",
    "state": "작업 중",
-   "last_activity_at": "2026-12-02T19:24:14+09:00"
+   "last_activity_at": "2026-12-02T19:25:07+09:00"
   },
   {
    "name": "경기 AI",
    "state": "작업 중",
-   "last_activity_at": "2026-12-02T19:22:51+09:00"
+   "last_activity_at": "2026-12-02T19:25:26+09:00"
   },
   {
    "name": "구단·대회·저장",
    "state": "작업 중",
-   "last_activity_at": "2026-12-02T19:20:29+09:00"
+   "last_activity_at": "2026-12-02T19:24:47+09:00"
   },
   {
    "name": "검증·내러티브 엔진",
    "state": "작업 중",
-   "last_activity_at": "2026-12-02T19:23:02+09:00"
+   "last_activity_at": "2026-12-02T19:24:45+09:00"
   },
   {
    "name": "아트",
    "state": "작업 중",
-   "last_activity_at": "2026-12-02T19:23:53+09:00"
+   "last_activity_at": "2026-12-02T19:24:48+09:00"
   },
   {
    "name": "글·현황 문장",
