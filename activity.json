@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-02T19:26:26+09:00",
+ "generated_at": "2026-12-02T19:27:26+09:00",
  "roles": [
   {
    "name": "총괄",
    "state": "작업 중",
-   "last_activity_at": "2026-12-02T19:26:13+09:00"
+   "last_activity_at": "2026-12-02T19:26:57+09:00"
   },
   {
    "name": "통합·배포",
    "state": "작업 중",
-   "last_activity_at": "2026-12-02T19:26:21+09:00"
+   "last_activity_at": "2026-12-02T19:26:52+09:00"
   },
   {
    "name": "경기 코어",
    "state": "작업 중",
-   "last_activity_at": "2026-12-02T19:26:19+09:00"
+   "last_activity_at": "2026-12-02T19:27:06+09:00"
   },
   {
    "name": "경기 AI",
    "state": "작업 중",
-   "last_activity_at": "2026-12-02T19:26:01+09:00"
+   "last_activity_at": "2026-12-02T19:26:53+09:00"
   },
   {
    "name": "구단·대회·저장",
    "state": "작업 중",
-   "last_activity_at": "2026-12-02T19:24:47+09:00"
+   "last_activity_at": "2026-12-02T19:27:24+09:00"
   },
   {
    "name": "검증·내러티브 엔진",
