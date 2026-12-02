@@ -153,8 +153,9 @@ ol.steps li:first-child{border-top:0}
 .cx-find{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 6px}
 .book-entry{padding:14px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
 .book-entry img{display:block;width:auto;max-width:min(100%,96px);height:auto;max-height:96px;object-fit:contain}
-.book-entry dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:8px 0 0}
+.book-entry dl{display:grid;grid-template-columns:fit-content(38%) minmax(0,1fr);gap:4px 12px;margin:8px 0 0}
 .book-entry dt{color:var(--ink-2)}.book-entry dd{margin:0}
+.book-entry h4,.book-entry details{margin:12px 0 0}.book-entry summary{cursor:pointer}
 .cx-find[hidden]{display:none}
 .cx-find label{font-size:13px;color:var(--ink-2)}
 .cx-find input{font:inherit;font-size:15px;min-height:44px;padding:6px 12px;border:1px solid var(--ink-3);border-radius:6px;background:var(--panel);color:var(--ink);width:min(100%,320px)}
