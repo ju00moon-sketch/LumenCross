@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-03T11:04:43+09:00",
+ "generated_at": "2026-12-03T11:05:43+09:00",
  "roles": [
   {
    "name": "총괄",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T11:04:43+09:00"
+   "last_activity_at": "2026-12-03T11:05:43+09:00"
   },
   {
    "name": "통합·배포",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T11:04:00+09:00"
+   "last_activity_at": "2026-12-03T11:05:16+09:00"
   },
   {
    "name": "경기 코어",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T10:18:36+09:00"
+   "last_activity_at": "2026-12-03T11:05:41+09:00"
   },
   {
    "name": "경기 AI",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T11:02:02+09:00"
+   "last_activity_at": "2026-12-03T11:05:41+09:00"
   },
   {
    "name": "구단·대회·저장",
-   "state": "작업 중",
-   "last_activity_at": "2026-12-03T11:04:40+09:00"
+   "state": "대기",
+   "last_activity_at": "2026-12-03T11:05:37+09:00"
   },
   {
    "name": "검증·내러티브 엔진",
@@ -43,23 +43,23 @@
   },
   {
    "name": "아트",
-   "state": "대기",
-   "last_activity_at": "2026-12-03T10:52:00+09:00"
+   "state": "작업 중",
+   "last_activity_at": "2026-12-03T11:05:20+09:00"
   },
   {
    "name": "글·현황 문장",
-   "state": "대기",
-   "last_activity_at": "2026-12-03T10:29:09+09:00"
+   "state": "작업 중",
+   "last_activity_at": "2026-12-03T11:05:38+09:00"
   },
   {
    "name": "UI 소스 작성",
-   "state": "작업 중",
-   "last_activity_at": "2026-12-03T11:04:31+09:00"
+   "state": "대기",
+   "last_activity_at": "2026-12-03T11:04:54+09:00"
   },
   {
    "name": "레벨",
-   "state": "대기",
-   "last_activity_at": "2026-12-03T10:29:23+09:00"
+   "state": "작업 중",
+   "last_activity_at": "2026-12-03T11:05:43+09:00"
   }
  ]
 }
