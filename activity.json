@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-12-03T11:13:43+09:00",
+ "generated_at": "2026-12-03T11:14:43+09:00",
  "roles": [
   {
    "name": "총괄",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T11:13:39+09:00"
+   "last_activity_at": "2026-12-03T11:14:40+09:00"
   },
   {
    "name": "통합·배포",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T11:13:40+09:00"
+   "last_activity_at": "2026-12-03T11:14:07+09:00"
   },
   {
    "name": "경기 코어",
-   "state": "대기",
-   "last_activity_at": "2026-12-03T11:07:25+09:00"
+   "state": "작업 중",
+   "last_activity_at": "2026-12-03T11:14:42+09:00"
   },
   {
    "name": "경기 AI",
-   "state": "대기",
-   "last_activity_at": "2026-12-03T11:12:12+09:00"
+   "state": "작업 중",
+   "last_activity_at": "2026-12-03T11:14:42+09:00"
   },
   {
    "name": "구단·대회·저장",
-   "state": "대기",
-   "last_activity_at": "2026-12-03T11:05:37+09:00"
+   "state": "작업 중",
+   "last_activity_at": "2026-12-03T11:14:38+09:00"
   },
   {
    "name": "검증·내러티브 엔진",
-   "state": "작업 중",
-   "last_activity_at": "2026-12-03T11:13:32+09:00"
+   "state": "대기",
+   "last_activity_at": "2026-12-03T11:14:26+09:00"
   },
   {
    "name": "QA A",
@@ -38,8 +38,8 @@
   },
   {
    "name": "QA B",
-   "state": "작업 중",
-   "last_activity_at": "2026-12-03T11:13:41+09:00"
+   "state": "대기",
+   "last_activity_at": "2026-12-03T11:14:28+09:00"
   },
   {
    "name": "아트",
@@ -49,12 +49,12 @@
   {
    "name": "글·현황 문장",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T11:13:38+09:00"
+   "last_activity_at": "2026-12-03T11:14:42+09:00"
   },
   {
    "name": "UI 소스 작성",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T11:13:39+09:00"
+   "last_activity_at": "2026-12-03T11:14:41+09:00"
   },
   {
    "name": "레벨",
