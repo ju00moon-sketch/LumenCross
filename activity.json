@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-03T09:05:43+09:00",
+ "generated_at": "2026-12-03T09:06:43+09:00",
  "roles": [
   {
    "name": "총괄",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T09:03:50+09:00"
+   "last_activity_at": "2026-12-03T09:06:38+09:00"
   },
   {
    "name": "통합·배포",
@@ -13,8 +13,8 @@
   },
   {
    "name": "경기 코어",
-   "state": "대기",
-   "last_activity_at": "2026-12-03T07:16:51+09:00"
+   "state": "작업 중",
+   "last_activity_at": "2026-12-03T09:06:43+09:00"
   },
   {
    "name": "경기 AI",
@@ -33,23 +33,23 @@
   },
   {
    "name": "QA A",
-   "state": "대기",
-   "last_activity_at": "2026-12-03T06:47:42+09:00"
+   "state": "작업 중",
+   "last_activity_at": "2026-12-03T09:06:43+09:00"
   },
   {
    "name": "QA B",
-   "state": "대기",
-   "last_activity_at": "2026-12-03T06:45:29+09:00"
+   "state": "작업 중",
+   "last_activity_at": "2026-12-03T09:06:43+09:00"
   },
   {
    "name": "아트",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T09:05:24+09:00"
+   "last_activity_at": "2026-12-03T09:06:37+09:00"
   },
   {
    "name": "글·현황 문장",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T09:05:23+09:00"
+   "last_activity_at": "2026-12-03T09:06:35+09:00"
   },
   {
    "name": "UI 소스 작성",
@@ -59,7 +59,7 @@
   {
    "name": "레벨",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T09:05:28+09:00"
+   "last_activity_at": "2026-12-03T09:06:41+09:00"
   }
  ]
 }
