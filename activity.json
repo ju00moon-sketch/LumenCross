@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T09:15:43+09:00",
+ "generated_at": "2026-12-03T09:16:43+09:00",
  "roles": [
   {
    "name": "총괄",
@@ -29,17 +29,17 @@
   {
    "name": "검증·내러티브 엔진",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T09:15:30+09:00"
+   "last_activity_at": "2026-12-03T09:16:32+09:00"
   },
   {
    "name": "QA A",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T09:15:26+09:00"
+   "last_activity_at": "2026-12-03T09:16:39+09:00"
   },
   {
    "name": "QA B",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T09:15:41+09:00"
+   "last_activity_at": "2026-12-03T09:16:41+09:00"
   },
   {
    "name": "아트",
@@ -49,17 +49,17 @@
   {
    "name": "글·현황 문장",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T09:14:41+09:00"
+   "last_activity_at": "2026-12-03T09:16:33+09:00"
   },
   {
    "name": "UI 소스 작성",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T09:15:40+09:00"
+   "last_activity_at": "2026-12-03T09:16:15+09:00"
   },
   {
    "name": "레벨",
    "state": "작업 중",
-   "last_activity_at": "2026-12-03T09:15:40+09:00"
+   "last_activity_at": "2026-12-03T09:16:40+09:00"
   }
  ]
 }
